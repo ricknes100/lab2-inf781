@@ -1,0 +1,59 @@
+# ============================================================
+# ARCHIVOS DE ENTORNO Y SECRETOS - NUNCA en el repositorio
+# ============================================================
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+
+# ============================================================
+# DEPENDENCIAS - Regeneradas con composer install
+# ============================================================
+/node_modules/
+/vendor/
+
+# ============================================================
+# ARCHIVOS GENERADOS Y COMPILADOS
+# ============================================================
+/public/build
+/public/hot
+/public/storage
+# ============================================================
+# ALMACENAMIENTO Y LOGS - Información sensible de runtime
+# ============================================================
+/storage/*.key
+/storage/pail
+/storage/logs/*.log
+/storage/app/public/
+
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+# ============================================================
+# CACHÉ DE FRAMEWORK
+# ============================================================
+/bootstrap/cache/*.php
+/.phpunit.cache
+
+# ============================================================
+# ARCHIVOS DE IDE Y SISTEMA OPERATIVO
+# ============================================================
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+/.fleet
+/.nova
+/.zed
+
+# ============================================================
+# ARCHIVOS DE PRUEBAS Y COBERTURA
+# ============================================================
+/coverage/
+/.phpunit.result.cache
+phpunit.xml
+!phpunit.xml.dist
